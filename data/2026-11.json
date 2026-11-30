@@ -43270,5 +43270,41 @@
     "skipped": null,
     "offline": null,
     "incognito_mode": null
+  },
+  {
+    "played_at": 1796071833295,
+    "track": "Reflections Laughing (feat. Travis Scott, Florence + The Machine)",
+    "artist": "The Weeknd, Travis Scott, Florence + The Machine",
+    "album": null,
+    "duration_ms": 291192,
+    "ms_played": null,
+    "source": "live_poll",
+    "platform": null,
+    "country": null,
+    "spotify_track_uri": null,
+    "reason_start": null,
+    "reason_end": null,
+    "shuffle": null,
+    "skipped": null,
+    "offline": null,
+    "incognito_mode": null
+  },
+  {
+    "played_at": 1796072175884,
+    "track": "E85",
+    "artist": "Don Toliver",
+    "album": null,
+    "duration_ms": 153181,
+    "ms_played": null,
+    "source": "live_poll",
+    "platform": null,
+    "country": null,
+    "spotify_track_uri": null,
+    "reason_start": null,
+    "reason_end": null,
+    "shuffle": null,
+    "skipped": null,
+    "offline": null,
+    "incognito_mode": null
   }
 ]
