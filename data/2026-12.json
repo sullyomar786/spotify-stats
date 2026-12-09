@@ -6154,5 +6154,41 @@
     "skipped": null,
     "offline": null,
     "incognito_mode": null
+  },
+  {
+    "played_at": 1796819588793,
+    "track": "Enjoy The Show - Instrumental",
+    "artist": "Aesthetic Future",
+    "album": null,
+    "duration_ms": 80692,
+    "ms_played": null,
+    "source": "live_poll",
+    "platform": null,
+    "country": null,
+    "spotify_track_uri": null,
+    "reason_start": null,
+    "reason_end": null,
+    "shuffle": null,
+    "skipped": null,
+    "offline": null,
+    "incognito_mode": null
+  },
+  {
+    "played_at": 1796819794697,
+    "track": "Lost in the Fire - Instrumental",
+    "artist": "Ren0wned",
+    "album": null,
+    "duration_ms": 199389,
+    "ms_played": null,
+    "source": "live_poll",
+    "platform": null,
+    "country": null,
+    "spotify_track_uri": null,
+    "reason_start": null,
+    "reason_end": null,
+    "shuffle": null,
+    "skipped": null,
+    "offline": null,
+    "incognito_mode": null
   }
 ]
