@@ -9790,5 +9790,41 @@
     "skipped": null,
     "offline": null,
     "incognito_mode": null
+  },
+  {
+    "played_at": 1797204008618,
+    "track": "Trance (with Travis Scott & Young Thug)",
+    "artist": "Metro Boomin, Travis Scott, Young Thug",
+    "album": null,
+    "duration_ms": 194786,
+    "ms_played": null,
+    "source": "live_poll",
+    "platform": null,
+    "country": null,
+    "spotify_track_uri": null,
+    "reason_start": null,
+    "reason_end": null,
+    "shuffle": null,
+    "skipped": null,
+    "offline": null,
+    "incognito_mode": null
+  },
+  {
+    "played_at": 1797204207276,
+    "track": "Mask Off (feat. Kendrick Lamar) - Remix",
+    "artist": "Future, Kendrick Lamar",
+    "album": null,
+    "duration_ms": 258426,
+    "ms_played": null,
+    "source": "live_poll",
+    "platform": null,
+    "country": null,
+    "spotify_track_uri": null,
+    "reason_start": null,
+    "reason_end": null,
+    "shuffle": null,
+    "skipped": null,
+    "offline": null,
+    "incognito_mode": null
   }
 ]
